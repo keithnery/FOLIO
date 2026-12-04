@@ -31,12 +31,17 @@ Each option in the quiz is linked to a list of books in `books.json`. Folio pick
 ## Project structure
 
 ```
-├── index.html
-├── style.css
-├── script.js
+FOLIO/
+├── assets/
+│   ├── favicon.svg
+│   └── logo.png
+├── .gitignore
+├── LICENSE
+├── README.md
 ├── books.json
-└── assets/
-    └── logo.png
+├── index.html
+├── script.js
+└── style.css
 ```
 
 ## Changelog
